@@ -67,16 +67,16 @@ https://forge.coreweave.com/wandb/pieski-ai/pjeski-ai?nw=nwuserdsw64165
 
 ### Metryki treningu i walidacji
 
-![Metryki treningu i walidacji](obrazki_readme/metryki_2026-12-3 o 20.27.11.png)
+![Metryki treningu i walidacji](obrazki_readme/metryki_2026-12-3%20o%2020.27.11.png)
 
 ### Test, learning rate i epoki
 
-![Test i learning rate i epoki](obrazki_readme/test_2026-12-3 o 20.27.29.png)
+![Test i learning rate i epoki](obrazki_readme/test_2026-12-3%20o%2020.27.29.png)
 
 ### System: karta graficzna | pamięć i procesor
 
-![Karta graficzna](obrazki_readme/karta_2026-12-3 o 20.29.36.png)
-![Pamiec i procesor](obrazki_readme/pamiec_2026-12-3 o 20.29.48.png)
+![Karta graficzna](obrazki_readme/karta_2026-12-3%20o%2020.29.36.png)
+![Pamiec i procesor](obrazki_readme/pamiec_2026-12-3%20o%2020.29.48.png)
 
 ### Najbardziej pewne błędy
 
